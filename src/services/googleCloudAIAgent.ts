@@ -3,7 +3,7 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 import { loggingService, createRequestMetadata } from './loggingService';
 
 // Google Cloud AI Configuration
-const GEMINI_API_KEY = 'AIzaSyCCNe5UjYbXm4UMssx3lE5Q71B7O2CU1Jk';
+const GEMINI_API_KEY = process.env.REACT_APP_GEMINI_API_KEY || '';
 const genAI = new GoogleGenerativeAI(GEMINI_API_KEY);
 
 // Initialize different Gemini models for specialized tasks

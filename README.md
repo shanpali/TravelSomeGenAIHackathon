@@ -88,11 +88,15 @@ A cutting-edge, AI-powered web application built for the **Gen AI Exchange Hacka
 
 ### Google Cloud AI Configuration
 
-The app is pre-configured with Google Cloud AI credentials:
-- **Gemini API Key**: `AIzaSyCCNe5UjYbXm4UMssx3lE5Q71B7O2CU1Jk`
+The app uses Google Cloud AI services:
 - **Gemini 1.5 Pro**: Advanced reasoning and complex task handling
 - **Gemini 1.5 Flash**: Fast response for real-time features
 - **Multi-Agent System**: Specialized AI agents for comprehensive travel planning
+
+**Setup Required**: Create a `.env` file with your Gemini API key:
+```
+REACT_APP_GEMINI_API_KEY=your_api_key_here
+```
 
 ### Google Cloud AI Features in Action
 - **Real-time Itinerary Generation**: AI agents work together to create personalized plans

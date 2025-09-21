@@ -1,7 +1,7 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
 // Google Cloud AI Configuration
-const API_KEY = 'AIzaSyCCNe5UjYbXm4UMssx3lE5Q71B7O2CU1Jk';
+const API_KEY = process.env.REACT_APP_GEMINI_API_KEY || '';
 const genAI = new GoogleGenerativeAI(API_KEY);
 
 // Multiple Gemini models for different use cases
